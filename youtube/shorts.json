@@ -1,7 +1,13 @@
 [
   {
-    "id": "s01", "slug": "honey-never-spoils-te", "lang": "te", "tag": "అద్భుత నిజాలు",
-    "colors": ["#ff9f1c", "#7a2e00"],
+    "id": "s01",
+    "slug": "honey-never-spoils-te",
+    "lang": "te",
+    "tag": "అద్భుత నిజాలు",
+    "colors": [
+      "#ff9f1c",
+      "#7a2e00"
+    ],
     "title": "3000 ఏళ్ల తేనె ఇంకా తినొచ్చు! | Honey Never Spoils #shorts #telugufacts",
     "hook": "3000 ఏళ్ల తేనె\nఇంకా తినొచ్చు!",
     "slides": [
@@ -17,8 +23,14 @@
     "voiceover": "మూడు వేల ఏళ్ల తేనె ఇంకా తినొచ్చు అంటే నమ్ముతారా? ఈజిప్ట్ పిరమిడ్లలో వేల ఏళ్ల నాటి తేనె కుండలు దొరికాయి. ఆశ్చర్యం ఏమిటంటే ఆ తేనె ఇంకా పాడవలేదు. ఎందుకంటే తేనెలో నీరు చాలా తక్కువ, అది సహజంగానే కొంచెం ఆమ్లత్వం కలిగి ఉంటుంది, తేనెటీగల ఎంజైమ్ వల్ల కొద్దిగా హైడ్రోజన్ పెరాక్సైడ్ కూడా తయారవుతుంది. అందుకే బ్యాక్టీరియా అందులో బ్రతకలేవు. కానీ మూత తెరిచి ఉంచితే గాలిలోని తేమ చేరుతుంది, కాబట్టి మూత గట్టిగా పెట్టండి. ఇలాంటి నిజాల కోసం సబ్‌స్క్రైబ్ చేయండి."
   },
   {
-    "id": "s02", "slug": "octopus-3-hearts-en", "lang": "en", "tag": "Amazing Facts",
-    "colors": ["#3a86ff", "#10002b"],
+    "id": "s02",
+    "slug": "octopus-3-hearts-en",
+    "lang": "en",
+    "tag": "Amazing Facts",
+    "colors": [
+      "#3a86ff",
+      "#10002b"
+    ],
     "title": "Octopus Has 3 Hearts & Blue Blood?! #shorts #facts",
     "hook": "This animal has\n3 hearts and\nBLUE blood",
     "slides": [
@@ -33,8 +45,14 @@
     "voiceover": "This animal has three hearts and blue blood. Meet the octopus. Two hearts pump blood to its gills, and the third pumps it to the rest of its body. Its blood is blue because it uses copper, not iron, to carry oxygen. Here's the wild part: when it swims, that main heart stops beating. That's why octopuses prefer to crawl. And most of its neurons are in its eight arms, not its head. Follow for a new fact every day."
   },
   {
-    "id": "s03", "slug": "one-percent-better-te", "lang": "te", "tag": "మోటివేషన్",
-    "colors": ["#8338ec", "#1a0033"],
+    "id": "s03",
+    "slug": "one-percent-better-te",
+    "lang": "te",
+    "tag": "మోటివేషన్",
+    "colors": [
+      "#8338ec",
+      "#1a0033"
+    ],
     "title": "రోజుకు 1% మారితే జీవితం ఎలా మారుతుంది? #shorts #telugumotivation",
     "hook": "రోజుకు 1% మారితే\nఏమవుతుంది?",
     "slides": [
@@ -51,8 +69,14 @@
     "voiceover": "రోజుకు కేవలం ఒక్క శాతం మారితే ఏమవుతుందో తెలుసా? ప్రతి రోజు ఒక్క శాతం మెరుగుపడితే, ఒక సంవత్సరం తర్వాత మీరు దాదాపు ముప్పై ఏడు రెట్లు మెరుగవుతారు. అదే రోజుకు ఒక్క శాతం వెనక్కి వెళ్తే, సంవత్సరం చివరికి దాదాపు సున్నాకి వస్తారు. చిన్న అలవాట్లే పెద్ద మార్పు తెస్తాయి. ఈ రోజు మీ ఒక్క శాతం ఏమిటి? కామెంట్‌లో చెప్పండి."
   },
   {
-    "id": "s04", "slug": "20-20-20-eye-rule-en", "lang": "en", "tag": "Tech & Health",
-    "colors": ["#06d6a0", "#073b4c"],
+    "id": "s04",
+    "slug": "20-20-20-eye-rule-en",
+    "lang": "en",
+    "tag": "Tech & Health",
+    "colors": [
+      "#06d6a0",
+      "#073b4c"
+    ],
     "title": "Phone Eye Strain? Try the 20-20-20 Rule #shorts #tech",
     "hook": "Eyes hurt after\nusing your phone?",
     "slides": [
@@ -67,8 +91,14 @@
     "voiceover": "Do your eyes hurt after using your phone? Try the twenty twenty twenty rule. Every twenty minutes, look at something twenty feet away, for twenty seconds. It gives your eye muscles a break from close-up focus. Bonus tip: turn on night light or eye comfort mode after sunset. Save this and follow for more tips."
   },
   {
-    "id": "s05", "slug": "stomach-acid-te", "lang": "te", "tag": "సైన్స్ నిజాలు",
-    "colors": ["#ef476f", "#3d0014"],
+    "id": "s05",
+    "slug": "stomach-acid-te",
+    "lang": "te",
+    "tag": "సైన్స్ నిజాలు",
+    "colors": [
+      "#ef476f",
+      "#3d0014"
+    ],
     "title": "మన కడుపు తనను తానే ఎందుకు జీర్ణం చేసుకోదు? #shorts #telugufacts",
     "hook": "మన కడుపు తనను తానే\nఎందుకు జీర్ణం\nచేసుకోదు?",
     "slides": [
@@ -83,8 +113,14 @@
     "voiceover": "మన కడుపు తనను తానే ఎందుకు జీర్ణం చేసుకోదు? కడుపులో ఉండే హైడ్రోక్లోరిక్ ఆమ్లం చాలా బలమైనది, అది మాంసాన్ని కూడా జీర్ణం చేయగలదు. మరి కడుపు గోడ ఎందుకు కరగదు? ఎందుకంటే కడుపు లోపల మందపాటి శ్లేష్మం పొర ఉంటుంది, ఇంకా కడుపు లోపలి కణాలు కొన్ని రోజులకోసారి కొత్తగా తయారవుతాయి. ఈ రక్షణ దెబ్బతింటే అల్సర్లు వస్తాయి. మరిన్ని సైన్స్ నిజాల కోసం సబ్‌స్క్రైబ్ చేయండి."
   },
   {
-    "id": "s06", "slug": "rule-of-72-en", "lang": "en", "tag": "Money Tips",
-    "colors": ["#2a9d8f", "#03120e"],
+    "id": "s06",
+    "slug": "rule-of-72-en",
+    "lang": "en",
+    "tag": "Money Tips",
+    "colors": [
+      "#2a9d8f",
+      "#03120e"
+    ],
     "title": "When Will Your Money Double? The Rule of 72 #shorts #money",
     "hook": "When will your\nmoney DOUBLE?",
     "slides": [
@@ -97,5 +133,183 @@
     ],
     "end": "Follow for simple money tips\n(Not financial advice)",
     "voiceover": "When will your money double? Use the rule of seventy-two. Divide seventy-two by the yearly interest rate, and you get the years it takes to double. At eight percent, that's nine years. At twelve percent, six years. It works for inflation too: at six percent inflation, prices double in about twelve years. That's why money sitting idle slowly loses value. Follow for simple money tips."
+  },
+  {
+    "id": "s07",
+    "slug": "try-humming-en",
+    "lang": "en",
+    "tag": "Try It Now",
+    "colors": [
+      "#f72585",
+      "#3a0ca3"
+    ],
+    "title": "Try to Hum With Your Nose Closed 😂 #shorts #facts",
+    "hook": "Try this right now.\nI bet you CAN'T.",
+    "slides": [
+      "Close your nose with your fingers.",
+      "Now try to hum.",
+      "...You can't, right?",
+      "Humming pushes air out through your nose.",
+      "Block your nose and the air has nowhere to go, so the sound stops.",
+      "Comment 'I tried' if you just did it!"
+    ],
+    "end": "Follow for more crazy facts",
+    "voiceover": "Try this right now, I bet you can't do it. Close your nose with your fingers. Now try to hum. You can't, right? Humming pushes air out through your nose. When you block your nose, the air has nowhere to go, so the sound stops. Comment I tried if you just did it, and follow for more crazy facts."
+  },
+  {
+    "id": "s08",
+    "slug": "heart-beats-te",
+    "lang": "te",
+    "tag": "అద్భుత నిజాలు",
+    "colors": [
+      "#e63946",
+      "#370617"
+    ],
+    "title": "మీ గుండె రోజుకు ఎన్నిసార్లు కొట్టుకుంటుందో తెలుసా? #shorts #telugufacts",
+    "hook": "మీ గుండె రోజుకు\nఎన్నిసార్లు\nకొట్టుకుంటుంది?",
+    "slides": [
+      "నిమిషానికి సుమారు 70 సార్లు",
+      "గంటకు సుమారు 4,200 సార్లు",
+      "రోజుకు దాదాపు 1 లక్ష సార్లు!",
+      "ఒక్క రోజులో దాదాపు 7,000 లీటర్ల రక్తాన్ని పంప్ చేస్తుంది",
+      "అంటే ఒక పెద్ద వాటర్ ట్యాంకర్ నింపేంత!",
+      "మీ గుండె కోసం: రోజూ 30 నిమిషాలు నడవండి"
+    ],
+    "end": "ఇలాంటి నిజాల కోసం Subscribe చేయండి",
+    "voiceover": "మీ గుండె రోజుకు ఎన్నిసార్లు కొట్టుకుంటుందో తెలుసా? నిమిషానికి సుమారు డెబ్బై సార్లు, గంటకు సుమారు నాలుగు వేల రెండు వందల సార్లు, అంటే రోజుకు దాదాపు ఒక లక్ష సార్లు! ఒక్క రోజులో దాదాపు ఏడు వేల లీటర్ల రక్తాన్ని పంప్ చేస్తుంది, ఒక పెద్ద వాటర్ ట్యాంకర్ నింపేంత. మీ గుండె కోసం రోజూ ముప్పై నిమిషాలు నడవండి. ఇలాంటి నిజాల కోసం సబ్‌స్క్రైబ్ చేయండి."
+  },
+  {
+    "id": "s09",
+    "slug": "banana-is-berry-en",
+    "lang": "en",
+    "tag": "Amazing Facts",
+    "colors": [
+      "#ffbe0b",
+      "#7f5539"
+    ],
+    "title": "Bananas Are Berries but Strawberries Aren't?! #shorts #facts",
+    "hook": "A banana is a berry.\nA strawberry is NOT.",
+    "slides": [
+      "Sounds wrong, but it's true in botany.",
+      "A true berry grows from one flower with one ovary...",
+      "...and has its seeds inside.",
+      "Bananas, tomatoes, grapes and even watermelons fit that rule.",
+      "Strawberries carry their seeds on the outside.",
+      "So scientifically, they're not berries at all!"
+    ],
+    "end": "Follow for a new fact every day",
+    "voiceover": "A banana is a berry, but a strawberry is not. Sounds wrong, but it's true in botany. A true berry grows from one flower with one ovary and has its seeds inside. Bananas, tomatoes, grapes and even watermelons fit that rule. Strawberries carry their seeds on the outside, so scientifically they're not berries at all. Follow for a new fact every day."
+  },
+  {
+    "id": "s10",
+    "slug": "two-minute-rule-te",
+    "lang": "te",
+    "tag": "మోటివేషన్",
+    "colors": [
+      "#4361ee",
+      "#03045e"
+    ],
+    "title": "బద్ధకం పోగొట్టే 2 నిమిషాల నియమం #shorts #telugumotivation",
+    "hook": "బద్ధకం పోవాలంటే\nఈ ఒక్క నియమం చాలు",
+    "slides": [
+      "దీన్ని 2 నిమిషాల నియమం అంటారు",
+      "ఏ పని అయినా మొదటి 2 నిమిషాలు మాత్రమే చేయండి",
+      "పుస్తకం చదవాలా? కేవలం 1 పేజీ",
+      "వ్యాయామం చేయాలా? షూస్ వేసుకోండి చాలు",
+      "కష్టం మొదలుపెట్టడంలోనే ఉంటుంది",
+      "మొదలుపెట్టాక, కొనసాగించడం సులభం",
+      "ఈ రోజు మీరు ఏ పని మొదలుపెడతారు? కామెంట్ చేయండి"
+    ],
+    "end": "రోజూ మోటివేషన్ కోసం Subscribe చేయండి",
+    "voiceover": "బద్ధకం పోవాలంటే ఈ ఒక్క నియమం చాలు. దీన్ని రెండు నిమిషాల నియమం అంటారు. ఏ పని అయినా మొదటి రెండు నిమిషాలు మాత్రమే చేయండి. పుస్తకం చదవాలా? కేవలం ఒక్క పేజీ. వ్యాయామం చేయాలా? షూస్ వేసుకోండి చాలు. కష్టం అంతా మొదలుపెట్టడంలోనే ఉంటుంది, మొదలుపెట్టాక కొనసాగించడం సులభం. ఈ రోజు మీరు ఏ పని మొదలుపెడతారు? కామెంట్‌లో చెప్పండి."
+  },
+  {
+    "id": "s11",
+    "slug": "find-lost-phone-en",
+    "lang": "en",
+    "tag": "Tech Tips",
+    "colors": [
+      "#4cc9f0",
+      "#023e8a"
+    ],
+    "title": "Lost Your Android Phone? Do This FIRST #shorts #techtips",
+    "hook": "Lost your phone?\nDo this FIRST.",
+    "slides": [
+      "On any browser, go to:\ngoogle.com/android/find",
+      "Sign in with the same Google account as your phone.",
+      "See its location on the map.",
+      "Tap 'Play sound' to make it ring, even on silent.",
+      "Or lock it and show your contact number on screen.",
+      "Do it now: check that Find My Device is ON in Settings."
+    ],
+    "end": "Save this & share with family",
+    "voiceover": "Lost your phone? Do this first. On any browser, go to google dot com slash android slash find. Sign in with the same Google account as your phone. You'll see its location on the map. Tap play sound to make it ring, even on silent. Or lock it and show your contact number on the screen. And do this now: check that Find My Device is turned on in your settings. Save this and share it with your family."
+  },
+  {
+    "id": "s12",
+    "slug": "save-100-a-day-te",
+    "lang": "te",
+    "tag": "డబ్బు టిప్స్",
+    "colors": [
+      "#2d6a4f",
+      "#081c15"
+    ],
+    "title": "రోజుకు ₹100 ఆదా చేస్తే 10 ఏళ్లలో ఎంత? #shorts #telugumoney",
+    "hook": "రోజుకు ₹100 ఆదా చేస్తే\n10 ఏళ్లలో ఎంత?",
+    "slides": [
+      "రోజుకు ₹100 = నెలకు ₹3,000",
+      "డబ్బాలో దాచితే 10 ఏళ్లలో: ₹3.6 లక్షలు",
+      "అదే ₹3,000 నెలకు SIP లో పెడితే...",
+      "సగటున 12% రాబడి వస్తే 10 ఏళ్లలో: దాదాపు ₹7 లక్షలు!",
+      "తేడాకు కారణం: చక్రవడ్డీ (compounding)",
+      "గమనిక: రాబడి గ్యారంటీ కాదు, మార్కెట్ బట్టి మారుతుంది"
+    ],
+    "end": "డబ్బు టిప్స్ కోసం Subscribe చేయండి",
+    "voiceover": "రోజుకు వంద రూపాయలు ఆదా చేస్తే పది ఏళ్లలో ఎంత అవుతుందో తెలుసా? రోజుకు వంద అంటే నెలకు మూడు వేలు. డబ్బాలో దాచితే పది ఏళ్లలో సుమారు మూడు లక్షల అరవై వేలు. అదే మూడు వేలు నెలకు SIP లో పెట్టి, సగటున పన్నెండు శాతం రాబడి వస్తే, పది ఏళ్లలో దాదాపు ఏడు లక్షలు అవుతాయి. ఈ తేడాకు కారణం చక్రవడ్డీ. గమనిక: రాబడి గ్యారంటీ కాదు, మార్కెట్ బట్టి మారుతుంది. డబ్బు టిప్స్ కోసం సబ్‌స్క్రైబ్ చేయండి."
+  },
+  {
+    "id": "s13",
+    "slug": "chapter-one-en",
+    "lang": "en",
+    "tag": "Motivation",
+    "colors": [
+      "#9d4edd",
+      "#240046"
+    ],
+    "title": "Stop Comparing Your Chapter 1 to Their Chapter 20 #shorts #motivation",
+    "hook": "Feeling behind\nin life?",
+    "slides": [
+      "Watch this.",
+      "Don't compare your Chapter 1...",
+      "...to someone else's Chapter 20.",
+      "You see their success, not the years of failure behind it.",
+      "Every expert was once a beginner.",
+      "Compare yourself only to who you were yesterday.",
+      "Type 'Chapter 1' if you're just getting started."
+    ],
+    "end": "Follow for daily motivation",
+    "voiceover": "Feeling behind in life? Watch this. Don't compare your chapter one to someone else's chapter twenty. You see their success, not the years of failure behind it. Every expert was once a beginner. Compare yourself only to who you were yesterday. Type chapter one in the comments if you're just getting started."
+  },
+  {
+    "id": "s14",
+    "slug": "battery-20-80-te",
+    "lang": "te",
+    "tag": "టెక్ టిప్స్",
+    "colors": [
+      "#fb8500",
+      "#3d1a00"
+    ],
+    "title": "ఫోన్ బ్యాటరీ ఎక్కువ కాలం రావాలంటే ఇలా ఛార్జ్ చేయండి #shorts #telugutech",
+    "hook": "ఫోన్‌ను 100% ఛార్జ్\nచేస్తున్నారా?",
+    "slides": [
+      "బ్యాటరీ ఎక్కువ కాలం రావాలంటే 20% నుంచి 80% మధ్య ఉంచండి",
+      "0% వరకు పూర్తిగా అయిపోనివ్వకండి",
+      "రాత్రంతా 100% వద్ద ఉంచితే బ్యాటరీ త్వరగా బలహీనపడుతుంది",
+      "Settings లో Adaptive లేదా Optimized charging ఆన్ చేయండి",
+      "ఛార్జ్ చేస్తూ గేమ్స్ ఆడకండి, ఫోన్ వేడెక్కుతుంది",
+      "ఈ టిప్ ఉపయోగపడితే షేర్ చేయండి"
+    ],
+    "end": "టెక్ టిప్స్ కోసం Subscribe చేయండి",
+    "voiceover": "ఫోన్‌ను వంద శాతం ఛార్జ్ చేస్తున్నారా? బ్యాటరీ ఎక్కువ కాలం రావాలంటే ఇరవై నుంచి ఎనభై శాతం మధ్య ఉంచండి. సున్నా శాతం వరకు పూర్తిగా అయిపోనివ్వకండి. రాత్రంతా వంద శాతం వద్ద ఉంచితే బ్యాటరీ త్వరగా బలహీనపడుతుంది. సెట్టింగ్స్‌లో అడాప్టివ్ లేదా ఆప్టిమైజ్డ్ ఛార్జింగ్ ఆన్ చేయండి. ఛార్జ్ చేస్తూ గేమ్స్ ఆడకండి, ఫోన్ వేడెక్కుతుంది. ఈ టిప్ ఉపయోగపడితే షేర్ చేయండి."
   }
 ]
