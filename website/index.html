@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClipKaro Starter Kit – Learn Video Clipping for ₹199</title>
+  <meta name="description" content="Editing presets, caption templates, 50+ hooks and a step-by-step guide to start video clipping from your phone. One-time ₹199, instant access." />
+  <meta name="theme-color" content="#C2410C" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            saffron: '#F59E0B',
+            marigold: '#EA580C',
+            cta: '#C2410C',       /* darker saffron: white text passes 4.5:1 */
+            ctaDark: '#9A3412',
+            maroon: '#7F1D1D',
+            cream: '#FFF8EE',
+            ink: '#1F1A17',
+            muted: '#57534E'
+          },
+          fontFamily: {
+            head: ['Poppins', 'sans-serif'],
+            body: ['Mukta', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Mukta', sans-serif; font-size: 17px; line-height: 1.6; }
+
+    /* Fade-up on scroll */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .5s ease-out, transform .5s ease-out; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    /* Buttons */
+    .btn { transition: transform .2s ease-out, background-color .2s ease-out; }
+    .btn:hover { transform: scale(1.03); }
+    .btn:active { transform: scale(.98); }
+    :focus-visible { outline: 3px solid #7F1D1D; outline-offset: 3px; border-radius: 10px; }
+
+    /* Soft glow pulse on the main CTA (opacity + transform only) */
+    .glow { position: relative; isolation: isolate; }
+    .glow::after {
+      content: ""; position: absolute; inset: 0; border-radius: inherit; z-index: -1;
+      background: #F59E0B; opacity: 0; animation: glow 3.2s ease-out infinite;
+    }
+    @keyframes glow {
+      0%, 55% { opacity: 0; transform: scale(1); }
+      65% { opacity: .55; transform: scale(1); }
+      100% { opacity: 0; transform: scale(1.18, 1.45); }
+    }
+
+    /* Thin Indian-style border detail on cards */
+    .motif-card { position: relative; }
+    .motif-card::before {
+      content: ""; position: absolute; left: 16px; right: 16px; top: 0; height: 4px; border-radius: 0 0 6px 6px;
+      background: repeating-linear-gradient(90deg, #F59E0B 0 10px, #7F1D1D 10px 14px, #EA580C 14px 24px, transparent 24px 28px);
+    }
+
+    /* FAQ */
+    details summary { list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details .chev { transition: transform .25s ease-out; }
+    details[open] .chev { transform: rotate(180deg); }
+    details[open] .faq-body { animation: faqIn .3s ease-out; }
+    @keyframes faqIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
+    /* Mobile buy bar */
+    #buybar { transform: translateY(110%); transition: transform .3s ease-out; }
+    #buybar.show { transform: none; }
+
+    /* Mandala rotation (very slow, decorative) */
+    .spin-slow { animation: spin 120s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .glow::after, .spin-slow, details[open] .faq-body { animation: none; }
+      .btn, .btn:hover, .btn:active { transform: none; transition: none; }
+      #buybar { transition: none; }
+    }
+  </style>
+</head>
+
+<body class="bg-cream text-ink antialiased pb-20 md:pb-0">
+
+  <!-- Reusable mandala pattern -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <defs>
+      <g id="mandala" fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="200" cy="200" r="190" />
+        <circle cx="200" cy="200" r="150" />
+        <circle cx="200" cy="200" r="110" />
+        <circle cx="200" cy="200" r="60" />
+        <circle cx="200" cy="200" r="22" />
+        <g id="petals">
+          <path d="M200 10 C230 70 230 110 200 140 C170 110 170 70 200 10Z" />
+          <path d="M200 90 C215 115 215 135 200 150 C185 135 185 115 200 90Z" />
+          <circle cx="200" cy="30" r="6" />
+        </g>
+        <use href="#petals" transform="rotate(30 200 200)" />
+        <use href="#petals" transform="rotate(60 200 200)" />
+        <use href="#petals" transform="rotate(90 200 200)" />
+        <use href="#petals" transform="rotate(120 200 200)" />
+        <use href="#petals" transform="rotate(150 200 200)" />
+        <use href="#petals" transform="rotate(180 200 200)" />
+        <use href="#petals" transform="rotate(210 200 200)" />
+        <use href="#petals" transform="rotate(240 200 200)" />
+        <use href="#petals" transform="rotate(270 200 200)" />
+        <use href="#petals" transform="rotate(300 200 200)" />
+        <use href="#petals" transform="rotate(330 200 200)" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- 1. Sticky top bar -->
+  <header class="sticky top-0 z-30 bg-cream/95 backdrop-blur border-b border-orange-200">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2 font-head font-bold text-lg text-maroon cursor-pointer">
+        <svg class="w-8 h-8" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="7" fill="#C2410C"/>
+          <path d="M9 7.5v9l7.5-4.5L9 7.5Z" fill="#FFF8EE"/>
+        </svg>
+        <span data-product-name>ClipKaro</span>
+      </a>
+      <a href="#" data-buy class="btn cursor-pointer inline-flex items-center min-h-[44px] px-4 rounded-xl bg-cta hover:bg-ctaDark text-white font-head font-semibold text-sm sm:text-base">
+        Buy Now ₹199
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- 2. Hero -->
+    <section id="hero" class="relative overflow-hidden">
+      <svg class="spin-slow pointer-events-none absolute -right-40 -top-24 w-[560px] h-[560px] text-saffron opacity-20" viewBox="0 0 400 400" aria-hidden="true"><use href="#mandala"/></svg>
+      <svg class="spin-slow pointer-events-none absolute -left-48 bottom-[-220px] w-[460px] h-[460px] text-maroon opacity-10" viewBox="0 0 400 400" aria-hidden="true"><use href="#mandala"/></svg>
+
+      <div class="relative max-w-6xl mx-auto px-4 pt-12 pb-16 md:pt-20 md:pb-24 grid md:grid-cols-2 gap-10 items-center">
+        <div class="reveal">
+          <p class="inline-flex items-center gap-2 rounded-full bg-white border border-orange-200 px-3 py-1 text-sm font-semibold text-maroon">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18.5 21 12 16.5 5.5 21l2-7.5L2 9h7z"/></svg>
+            Made for beginners in India
+          </p>
+          <h1 class="mt-5 font-head font-extrabold text-[2rem] leading-tight sm:text-5xl text-ink">
+            Turn long videos into <span class="text-cta">scroll-stopping clips</span>, right from your phone
+          </h1>
+          <p class="mt-3 font-head font-semibold text-lg text-maroon">Phone se clipping seekho. Side income ka pehla step.</p>
+          <p class="mt-4 text-lg text-muted max-w-xl">
+            Presets, caption templates, 50+ hooks and a simple step-by-step guide, so you know exactly what to cut, how to edit it and where to post it.
+          </p>
+          <div class="mt-7 flex flex-col sm:flex-row sm:items-center gap-3">
+            <a href="#" data-buy class="glow btn cursor-pointer inline-flex justify-center items-center gap-2 min-h-[56px] px-7 rounded-2xl bg-cta hover:bg-ctaDark text-white font-head font-bold text-lg shadow-lg shadow-orange-300/50">
+              Get Instant Access – ₹199
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <p class="text-sm text-muted"><s>₹999</s> <span class="font-semibold text-maroon">One-time. No subscription.</span></p>
+          </div>
+          <ul class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm font-medium text-ink" aria-label="Purchase benefits">
+            <li class="flex items-center gap-1.5"><svg class="w-4 h-4 text-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>UPI</li>
+            <li class="flex items-center gap-1.5"><svg class="w-4 h-4 text-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Instant download</li>
+            <li class="flex items-center gap-1.5"><svg class="w-4 h-4 text-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Secure payment</li>
+          </ul>
+        </div>
+
+        <!-- Hero visual: phone mockup built with CSS (no image weight) -->
+        <div class="reveal flex justify-center" aria-hidden="true">
+          <div class="relative w-[240px] sm:w-[270px] aspect-[9/18] rounded-[2.2rem] bg-ink p-3 shadow-2xl rotate-2">
+            <div class="h-full w-full rounded-[1.7rem] overflow-hidden bg-gradient-to-b from-maroon via-marigold to-saffron relative">
+              <div class="absolute top-3 left-1/2 -translate-x-1/2 w-16 h-1.5 rounded-full bg-black/40"></div>
+              <div class="absolute inset-x-4 top-[38%] text-center">
+                <p class="font-head font-extrabold text-white text-xl leading-snug drop-shadow">“Ye galti mat karna…”</p>
+                <p class="mt-2 inline-block bg-white text-ink font-head font-bold text-xs px-2 py-1 rounded">AUTO CAPTION</p>
+              </div>
+              <div class="absolute bottom-4 inset-x-4">
+                <div class="h-1.5 rounded-full bg-white/30"><div class="h-1.5 w-2/3 rounded-full bg-white"></div></div>
+                <div class="mt-3 flex gap-1.5">
+                  <div class="h-8 flex-1 rounded bg-white/25"></div>
+                  <div class="h-8 flex-1 rounded bg-white/60 ring-2 ring-white"></div>
+                  <div class="h-8 flex-1 rounded bg-white/25"></div>
+                  <div class="h-8 flex-1 rounded bg-white/25"></div>
+                </div>
+              </div>
+            </div>
+            <div class="absolute -left-10 top-10 bg-white rounded-xl shadow-lg px-3 py-2 text-xs font-semibold text-ink -rotate-3">60-sec Reel</div>
+            <div class="absolute -right-8 bottom-16 bg-white rounded-xl shadow-lg px-3 py-2 text-xs font-semibold text-maroon rotate-3">Hook #27</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Problem -> solution -->
+    <section class="bg-white border-y border-orange-100">
+      <div class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+        <div class="reveal max-w-2xl">
+          <h2 class="font-head font-bold text-3xl sm:text-4xl">Want to start clipping but don't know where to begin?</h2>
+          <p class="mt-3 text-lg text-muted">Most beginners get stuck on the same three things. This kit fixes each one.</p>
+        </div>
+        <div class="mt-10 grid md:grid-cols-3 gap-5">
+          <article class="reveal motif-card rounded-2xl border border-orange-200 bg-cream p-6 pt-7">
+            <p class="text-sm font-semibold text-maroon uppercase tracking-wide">The problem</p>
+            <h3 class="mt-1 font-head font-semibold text-xl">"Which part of the video should I cut?"</h3>
+            <p class="mt-3 text-muted"><span class="font-semibold text-ink">The fix:</span> a simple checklist to spot the 30–60 seconds worth clipping in any podcast or stream.</p>
+          </article>
+          <article class="reveal motif-card rounded-2xl border border-orange-200 bg-cream p-6 pt-7">
+            <p class="text-sm font-semibold text-maroon uppercase tracking-wide">The problem</p>
+            <h3 class="mt-1 font-head font-semibold text-xl">"Editing takes me hours."</h3>
+            <p class="mt-3 text-muted"><span class="font-semibold text-ink">The fix:</span> ready-made presets and caption templates. Load, adjust, export.</p>
+          </article>
+          <article class="reveal motif-card rounded-2xl border border-orange-200 bg-cream p-6 pt-7">
+            <p class="text-sm font-semibold text-maroon uppercase tracking-wide">The problem</p>
+            <h3 class="mt-1 font-head font-semibold text-xl">"People scroll past my clips."</h3>
+            <p class="mt-3 text-muted"><span class="font-semibold text-ink">The fix:</span> 50+ tested hook lines for the first 3 seconds, in English and Hinglish.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. What's inside -->
+    <section id="inside" class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+      <div class="reveal text-center max-w-2xl mx-auto">
+        <h2 class="font-head font-bold text-3xl sm:text-4xl">What's inside the kit</h2>
+        <p class="mt-3 text-lg text-muted">Everything you need for your first clip. Nothing you don't.</p>
+      </div>
+      <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div class="reveal rounded-2xl bg-white border border-orange-100 p-6 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-cta grid place-items-center">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.1 15.9M14.5 14.5L20 20M8.1 8.1L12 12"/></svg>
+          </div>
+          <h3 class="mt-4 font-head font-semibold text-lg">Step-by-step clipping guide</h3>
+          <p class="mt-2 text-muted">From finding the video to posting the clip, explained in simple Hinglish.</p>
+        </div>
+        <div class="reveal rounded-2xl bg-white border border-orange-100 p-6 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-cta grid place-items-center">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg>
+          </div>
+          <h3 class="mt-4 font-head font-semibold text-lg">Editing presets</h3>
+          <p class="mt-2 text-muted">Colour and zoom presets for [CapCut / VN], so every clip looks clean.</p>
+        </div>
+        <div class="reveal rounded-2xl bg-white border border-orange-100 p-6 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-cta grid place-items-center">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4M7 11h10"/></svg>
+          </div>
+          <h3 class="mt-4 font-head font-semibold text-lg">Caption templates</h3>
+          <p class="mt-2 text-muted">Bold, readable caption styles that work on small phone screens.</p>
+        </div>
+        <div class="reveal rounded-2xl bg-white border border-orange-100 p-6 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-cta grid place-items-center">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3 class="mt-4 font-head font-semibold text-lg">50+ hook lines</h3>
+          <p class="mt-2 text-muted">Opening lines for the first 3 seconds, so viewers stop scrolling.</p>
+        </div>
+        <div class="reveal rounded-2xl bg-white border border-orange-100 p-6 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-cta grid place-items-center">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+          </div>
+          <h3 class="mt-4 font-head font-semibold text-lg">Works on your phone</h3>
+          <p class="mt-2 text-muted">No laptop or paid software needed to get started.</p>
+        </div>
+        <div class="reveal rounded-2xl bg-white border border-orange-100 p-6 shadow-sm">
+          <div class="w-12 h-12 rounded-xl bg-orange-100 text-cta grid place-items-center">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg>
+          </div>
+          <h3 class="mt-4 font-head font-semibold text-lg">Lifetime updates</h3>
+          <p class="mt-2 text-muted">Pay once. Get every future update to the kit at no extra cost.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. How it works -->
+    <section class="bg-maroon text-cream relative overflow-hidden">
+      <svg class="pointer-events-none absolute -right-32 -top-32 w-[420px] h-[420px] text-saffron opacity-10" viewBox="0 0 400 400" aria-hidden="true"><use href="#mandala"/></svg>
+      <div class="relative max-w-6xl mx-auto px-4 py-16 md:py-20">
+        <h2 class="reveal font-head font-bold text-3xl sm:text-4xl text-center">Start in 3 simple steps</h2>
+        <ol class="mt-10 grid md:grid-cols-3 gap-6">
+          <li class="reveal rounded-2xl bg-white/10 border border-white/20 p-6">
+            <span class="w-11 h-11 rounded-full bg-saffron text-ink font-head font-bold grid place-items-center">1</span>
+            <h3 class="mt-4 font-head font-semibold text-xl">Pay ₹199</h3>
+            <p class="mt-2 text-orange-100">UPI, GPay, PhonePe, Paytm or card. Takes under a minute.</p>
+          </li>
+          <li class="reveal rounded-2xl bg-white/10 border border-white/20 p-6">
+            <span class="w-11 h-11 rounded-full bg-saffron text-ink font-head font-bold grid place-items-center">2</span>
+            <h3 class="mt-4 font-head font-semibold text-xl">Get your link</h3>
+            <p class="mt-2 text-orange-100">Download link arrives on WhatsApp and email right after payment.</p>
+          </li>
+          <li class="reveal rounded-2xl bg-white/10 border border-white/20 p-6">
+            <span class="w-11 h-11 rounded-full bg-saffron text-ink font-head font-bold grid place-items-center">3</span>
+            <h3 class="mt-4 font-head font-semibold text-xl">Start clipping</h3>
+            <p class="mt-2 text-orange-100">Open the guide, load the presets and make your first clip today.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. Testimonials (placeholders) -->
+    <section class="max-w-6xl mx-auto px-4 py-16 md:py-20">
+      <div class="reveal text-center max-w-2xl mx-auto">
+        <h2 class="font-head font-bold text-3xl sm:text-4xl">What buyers say</h2>
+        <p class="mt-3 text-sm font-semibold text-maroon bg-orange-100 inline-block px-3 py-1 rounded-full">PLACEHOLDER: replace with real reviews before launch</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-5">
+        <figure class="reveal motif-card rounded-2xl bg-white border border-orange-100 p-6 pt-7 shadow-sm">
+          <blockquote class="text-ink">“[Customer quote here: what they made with the kit, in their own words.]”</blockquote>
+          <figcaption class="mt-4 flex items-center gap-3">
+            <span class="w-10 h-10 rounded-full bg-orange-100 text-cta font-head font-bold grid place-items-center" aria-hidden="true">A</span>
+            <span><span class="block font-semibold">[Customer name]</span><span class="text-sm text-muted">[City] · [Instagram handle]</span></span>
+          </figcaption>
+        </figure>
+        <figure class="reveal motif-card rounded-2xl bg-white border border-orange-100 p-6 pt-7 shadow-sm">
+          <blockquote class="text-ink">“[Customer quote here.]”</blockquote>
+          <figcaption class="mt-4 flex items-center gap-3">
+            <span class="w-10 h-10 rounded-full bg-orange-100 text-cta font-head font-bold grid place-items-center" aria-hidden="true">B</span>
+            <span><span class="block font-semibold">[Customer name]</span><span class="text-sm text-muted">[City] · [Instagram handle]</span></span>
+          </figcaption>
+        </figure>
+        <figure class="reveal motif-card rounded-2xl bg-white border border-orange-100 p-6 pt-7 shadow-sm">
+          <blockquote class="text-ink">“[Customer quote here.]”</blockquote>
+          <figcaption class="mt-4 flex items-center gap-3">
+            <span class="w-10 h-10 rounded-full bg-orange-100 text-cta font-head font-bold grid place-items-center" aria-hidden="true">C</span>
+            <span><span class="block font-semibold">[Customer name]</span><span class="text-sm text-muted">[City] · [Instagram handle]</span></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 7. Price box -->
+    <section id="price" class="px-4 pb-16 md:pb-24">
+      <div class="reveal relative max-w-lg mx-auto rounded-3xl bg-white border-2 border-saffron shadow-xl overflow-hidden">
+        <svg class="pointer-events-none absolute -right-24 -top-24 w-72 h-72 text-saffron opacity-15" viewBox="0 0 400 400" aria-hidden="true"><use href="#mandala"/></svg>
+        <div class="relative bg-gradient-to-r from-cta to-maroon text-white text-center py-3 font-head font-semibold">One-time payment · Lifetime access</div>
+        <div class="relative p-7 sm:p-9">
+          <h2 class="font-head font-bold text-2xl text-center"><span data-product-name>ClipKaro</span> Starter Kit</h2>
+          <p class="mt-4 text-center">
+            <span class="text-muted text-xl align-middle"><s>₹999</s></span>
+            <span class="font-head font-extrabold text-6xl text-cta align-middle ml-2">₹199</span>
+          </p>
+          <ul class="mt-7 space-y-3">
+            <li class="flex gap-3"><svg class="w-6 h-6 shrink-0 text-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Step-by-step clipping guide</li>
+            <li class="flex gap-3"><svg class="w-6 h-6 shrink-0 text-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Editing presets</li>
+            <li class="flex gap-3"><svg class="w-6 h-6 shrink-0 text-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Caption templates</li>
+            <li class="flex gap-3"><svg class="w-6 h-6 shrink-0 text-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>50+ hook lines (English + Hinglish)</li>
+            <li class="flex gap-3"><svg class="w-6 h-6 shrink-0 text-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Lifetime updates + WhatsApp support</li>
+          </ul>
+          <a href="#" data-buy class="btn cursor-pointer mt-8 flex justify-center items-center gap-2 min-h-[56px] rounded-2xl bg-cta hover:bg-ctaDark text-white font-head font-bold text-lg">
+            Get Instant Access – ₹199
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <p class="mt-4 text-center text-sm text-muted">Pay with</p>
+          <ul class="mt-2 flex flex-wrap justify-center gap-2 text-sm font-semibold" aria-label="Accepted payment methods">
+            <li class="px-3 py-1.5 rounded-lg bg-cream border border-orange-200">UPI</li>
+            <li class="px-3 py-1.5 rounded-lg bg-cream border border-orange-200">GPay</li>
+            <li class="px-3 py-1.5 rounded-lg bg-cream border border-orange-200">PhonePe</li>
+            <li class="px-3 py-1.5 rounded-lg bg-cream border border-orange-200">Paytm</li>
+            <li class="px-3 py-1.5 rounded-lg bg-cream border border-orange-200">Cards</li>
+          </ul>
+          <p class="mt-4 flex items-center justify-center gap-1.5 text-sm text-muted">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            Secure checkout · No sign-up needed
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section class="bg-white border-t border-orange-100">
+      <div class="max-w-3xl mx-auto px-4 py-16 md:py-20">
+        <h2 class="reveal font-head font-bold text-3xl sm:text-4xl text-center">Questions? Answers.</h2>
+        <div class="mt-10 space-y-3">
+          <details class="reveal rounded-2xl border border-orange-200 bg-cream">
+            <summary class="cursor-pointer flex items-center justify-between gap-4 p-5 min-h-[44px] font-head font-semibold">How do I get the kit after paying?<svg class="chev w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <div class="faq-body px-5 pb-5 text-muted">Right after payment you get a download link on WhatsApp and email. If it doesn't arrive in [10 minutes], message us on WhatsApp.</div>
+          </details>
+          <details class="reveal rounded-2xl border border-orange-200 bg-cream">
+            <summary class="cursor-pointer flex items-center justify-between gap-4 p-5 min-h-[44px] font-head font-semibold">I'm a complete beginner. Is this for me?<svg class="chev w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <div class="faq-body px-5 pb-5 text-muted">Yes. The guide starts from zero: no editing experience needed.</div>
+          </details>
+          <details class="reveal rounded-2xl border border-orange-200 bg-cream">
+            <summary class="cursor-pointer flex items-center justify-between gap-4 p-5 min-h-[44px] font-head font-semibold">Do I need a laptop?<svg class="chev w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <div class="faq-body px-5 pb-5 text-muted">No. Everything works on an Android phone or iPhone with free apps like [CapCut / VN].</div>
+          </details>
+          <details class="reveal rounded-2xl border border-orange-200 bg-cream">
+            <summary class="cursor-pointer flex items-center justify-between gap-4 p-5 min-h-[44px] font-head font-semibold">Will I definitely earn money?<svg class="chev w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <div class="faq-body px-5 pb-5 text-muted">No one can promise that. The kit teaches you the skill and gives you the tools. Results depend on your practice and consistency.</div>
+          </details>
+          <details class="reveal rounded-2xl border border-orange-200 bg-cream">
+            <summary class="cursor-pointer flex items-center justify-between gap-4 p-5 min-h-[44px] font-head font-semibold">What is the refund policy?<svg class="chev w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <div class="faq-body px-5 pb-5 text-muted">[Write your refund policy here, e.g. "Digital product, so no refunds once downloaded. If the file doesn't work, we'll fix it or refund you."]</div>
+          </details>
+          <details class="reveal rounded-2xl border border-orange-200 bg-cream">
+            <summary class="cursor-pointer flex items-center justify-between gap-4 p-5 min-h-[44px] font-head font-semibold">Is it lifetime access? How do I contact support?<svg class="chev w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+            <div class="faq-body px-5 pb-5 text-muted">Yes, pay once and keep it forever, including updates. For help, message us on <a href="#" data-whatsapp class="underline text-cta font-semibold">WhatsApp</a> or email <a href="#" data-email class="underline text-cta font-semibold" data-email-text>[your email]</a>.</div>
+          </details>
+        </div>
+        <div class="reveal mt-10 text-center">
+          <a href="#" data-buy class="btn cursor-pointer inline-flex justify-center items-center gap-2 min-h-[56px] px-8 rounded-2xl bg-cta hover:bg-ctaDark text-white font-head font-bold text-lg">
+            Get Instant Access – ₹199
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="bg-ink text-orange-50">
+    <div class="max-w-6xl mx-auto px-4 py-10 grid gap-6 md:grid-cols-2 md:items-center">
+      <div>
+        <p class="font-head font-bold text-lg"><span data-product-name>ClipKaro</span></p>
+        <p class="mt-1 text-sm text-orange-100/80">© <span id="year"></span> [Your name / business]. Made in India.</p>
+      </div>
+      <nav class="flex flex-wrap gap-x-5 gap-y-2 md:justify-end text-sm" aria-label="Footer">
+        <a href="#" data-whatsapp class="cursor-pointer inline-flex items-center gap-1.5 min-h-[44px] hover:text-saffron">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp support
+        </a>
+        <a href="#" data-email class="cursor-pointer inline-flex items-center min-h-[44px] hover:text-saffron">Email</a>
+        <a href="[privacy-policy-url]" class="cursor-pointer inline-flex items-center min-h-[44px] hover:text-saffron">Privacy</a>
+        <a href="[terms-url]" class="cursor-pointer inline-flex items-center min-h-[44px] hover:text-saffron">Terms</a>
+        <a href="[refund-policy-url]" class="cursor-pointer inline-flex items-center min-h-[44px] hover:text-saffron">Refund policy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- 10. Mobile buy bar -->
+  <div id="buybar" class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-orange-200 shadow-[0_-6px_20px_rgba(0,0,0,0.08)] px-4 py-3" aria-hidden="true">
+    <a href="#" data-buy tabindex="-1" class="btn cursor-pointer flex items-center justify-between min-h-[52px] px-5 rounded-2xl bg-cta text-white font-head font-bold">
+      <span>₹199 <s class="font-normal text-orange-200 text-sm ml-1">₹999</s></span>
+      <span class="inline-flex items-center gap-1.5">Buy Now
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+    </a>
+  </div>
+
+  <script>
+    /* ===== EDIT THESE ===== */
+    const CONFIG = {
+      productName: 'ClipKaro',                                   // your product name
+      paymentLink: 'https://rzp.io/l/YOUR-LINK',                // Razorpay / Cashfree / Instamojo payment page
+      whatsappNumber: '919999999999',                           // country code + number, no + or spaces
+      whatsappMessage: 'Hi, I have a question about the clipping kit',
+      email: 'support@example.com'
+    };
+    /* ====================== */
+
+    document.querySelectorAll('[data-buy]').forEach(a => {
+      a.href = CONFIG.paymentLink;
+      a.rel = 'noopener';
+    });
+    document.querySelectorAll('[data-whatsapp]').forEach(a => {
+      a.href = 'https://wa.me/' + CONFIG.whatsappNumber + '?text=' + encodeURIComponent(CONFIG.whatsappMessage);
+      a.target = '_blank'; a.rel = 'noopener';
+    });
+    document.querySelectorAll('[data-email]').forEach(a => { a.href = 'mailto:' + CONFIG.email; });
+    document.querySelectorAll('[data-email-text]').forEach(el => { el.textContent = CONFIG.email; });
+    document.querySelectorAll('[data-product-name]').forEach(el => { el.textContent = CONFIG.productName; });
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Fade-up on scroll
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Mobile buy bar: show after hero scrolls out, hide when price box is visible
+    const bar = document.getElementById('buybar');
+    const barLink = bar.querySelector('a');
+    let heroGone = false, priceVisible = false;
+    const updateBar = () => {
+      const show = heroGone && !priceVisible;
+      bar.classList.toggle('show', show);
+      bar.setAttribute('aria-hidden', String(!show));
+      barLink.tabIndex = show ? 0 : -1;
+    };
+    new IntersectionObserver(([e]) => { heroGone = !e.isIntersecting; updateBar(); }).observe(document.getElementById('hero'));
+    new IntersectionObserver(([e]) => { priceVisible = e.isIntersecting; updateBar(); }, { threshold: 0.3 }).observe(document.getElementById('price'));
+  </script>
+</body>
+</html>
