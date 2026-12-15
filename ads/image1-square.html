@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Image ad 1 – Phone se clipping seekho (1:1)</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  .stage{width:1080px;height:1080px}
+  .li{display:flex;align-items:center;gap:16px;font-size:36px;font-weight:600}
+  .li .ic{width:46px;height:46px;border-radius:50%;background:#FFEDD5;display:grid;place-items:center;flex:none}
+  #phone{left:668px;top:150px;width:350px;height:700px;border-radius:58px;background:var(--ink);padding:14px;transform:rotate(4deg);box-shadow:0 40px 80px rgba(127,29,29,.3)}
+  #screen{width:100%;height:100%;border-radius:46px;overflow:hidden;position:relative;background:linear-gradient(180deg,#7F1D1D 0%,#EA580C 55%,#F59E0B 100%)}
+  .chip{white-space:nowrap;background:#fff;border-radius:20px;padding:12px 22px;font-family:Poppins;font-weight:700;font-size:30px;box-shadow:0 14px 30px rgba(0,0,0,.15)}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="abs" data-mandala style="left:470px;top:-330px;width:900px;height:900px;color:var(--saffron);opacity:.22"></div>
+  <div class="abs" data-mandala style="left:-330px;top:700px;width:700px;height:700px;color:var(--maroon);opacity:.07"></div>
+  <div class="abs border-motif" style="left:0;right:0;top:0"></div>
+
+  <div class="abs brand" style="left:70px;top:62px;font-size:40px"><span data-logo="58"></span>ClipKaro</div>
+
+  <div class="abs h" style="left:70px;top:170px;width:600px;font-size:100px">Phone se<br>clipping<br><span style="color:var(--cta)">seekho.</span></div>
+  <div class="abs" style="left:70px;top:520px;width:560px;display:grid;gap:14px">
+    <div class="li"><span class="ic" data-icon="check,28,#C2410C"></span>Step-by-step guide</div>
+    <div class="li"><span class="ic" data-icon="check,28,#C2410C"></span>Editing presets + captions</div>
+    <div class="li"><span class="ic" data-icon="check,28,#C2410C"></span>50+ hook lines</div>
+  </div>
+
+  <div class="abs" style="left:70px;top:770px;display:flex;align-items:baseline;gap:22px">
+    <span class="h" style="font-size:130px;color:var(--cta)">₹199</span>
+    <span class="h7 strike" style="font-size:52px;color:var(--muted)">₹999<i></i></span>
+    <span style="font-size:32px;font-weight:600;color:var(--maroon)">one-time</span>
+  </div>
+  <div class="abs btn" style="left:70px;top:940px;height:96px;width:520px;border-radius:48px;font-size:40px">Get the kit – ₹199 <span data-icon="arrow,40,#fff"></span></div>
+
+  <div id="phone" class="abs">
+    <div id="screen">
+      <div class="abs" style="left:50%;top:18px;width:80px;height:10px;margin-left:-40px;border-radius:5px;background:rgba(0,0,0,.35)"></div>
+      <div class="abs h" style="left:20px;right:20px;top:34%;text-align:center;color:#fff;font-size:44px;line-height:1.3;text-shadow:0 4px 16px rgba(0,0,0,.35)">Ye galti mat <span style="background:#F59E0B;color:#1F1A17;border-radius:10px;padding:0 10px">karna…</span></div>
+      <div class="abs" style="left:28px;right:28px;bottom:34px;height:10px;border-radius:5px;background:rgba(255,255,255,.3)"><div style="width:64%;height:100%;border-radius:5px;background:#fff"></div></div>
+    </div>
+  </div>
+  <div class="abs chip" style="left:610px;top:250px;color:var(--maroon);transform:rotate(-4deg)">Hook #27</div>
+  <div class="abs chip" style="left:600px;top:660px;color:var(--cta);transform:rotate(3deg)">Auto captions</div>
+  <div class="abs" style="left:700px;top:930px;width:320px;text-align:center;font-size:30px;font-weight:600;color:var(--muted)">UPI · Instant access</div>
+</div>
+<script src="common.js"></script>
+</body>
+</html>

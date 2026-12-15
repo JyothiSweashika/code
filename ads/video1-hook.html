@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Video ad 1 – Clipping seekhna hai? (9:16, 15s)</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  .stage{width:1080px;height:1920px}
+  .card{left:90px;right:90px;height:170px;background:#fff;border:4px solid #FED7AA;border-radius:36px;display:flex;align-items:center;gap:34px;padding:0 44px;box-shadow:0 16px 40px rgba(127,29,29,.08)}
+  .card .ic{width:96px;height:96px;border-radius:50%;background:#FDE2E2;display:grid;place-items:center;flex:none}
+  .card b{font-family:Poppins;font-weight:700;font-size:58px;line-height:1.1}
+  .row{left:110px;right:90px;display:flex;align-items:center;gap:34px;color:#fff}
+  .row .ic{width:92px;height:92px;border-radius:50%;background:var(--saffron);display:grid;place-items:center;flex:none}
+  .row b{font-family:Poppins;font-weight:700;font-size:58px}
+  .center{left:0;right:0;text-align:center}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div id="m1" class="abs" data-mandala style="left:420px;top:-260px;width:1100px;height:1100px;color:var(--saffron);opacity:.2"></div>
+  <div id="m2" class="abs" data-mandala style="left:-520px;top:1180px;width:1000px;height:1000px;color:var(--maroon);opacity:.08"></div>
+  <div id="maroon" class="abs" style="inset:0;background:var(--maroon);opacity:0"></div>
+  <div id="m3" class="abs" data-mandala style="left:380px;top:-200px;width:1100px;height:1100px;color:var(--saffron);opacity:0"></div>
+
+  <div id="brand" class="abs brand" style="left:90px;top:230px;font-size:52px"><span data-logo="78"></span><span id="brandName">ClipKaro</span></div>
+
+  <!-- Scene A: hook -->
+  <div id="aTag" class="abs pill" style="left:90px;top:560px;font-size:44px;padding:14px 34px">Beginners ke liye · sirf phone se</div>
+  <div id="aTitle" class="abs h" style="left:90px;right:60px;top:690px;font-size:178px;transform-origin:left center">Clipping<br>seekhna<br><span style="color:var(--cta)">hai?</span></div>
+
+  <!-- Scene B: problems -->
+  <div id="bTitle" class="abs h" style="left:90px;right:60px;top:400px;font-size:112px">Par shuru<br>kaise karein?</div>
+  <div class="abs card b" style="top:760px"><span class="ic" data-icon="x,56,#7F1D1D"></span><b>Kya cut karein?</b></div>
+  <div class="abs card b" style="top:970px"><span class="ic" data-icon="x,56,#7F1D1D"></span><b>Editing mein ghante</b></div>
+  <div class="abs card b" style="top:1180px"><span class="ic" data-icon="x,56,#7F1D1D"></span><b>Koi dekhta hi nahi</b></div>
+
+  <!-- Scene C: the kit -->
+  <div id="cKick" class="abs h7" style="left:110px;top:400px;font-size:50px;color:var(--saffron)">Ab sab ek kit mein</div>
+  <div id="cTitle" class="abs h" style="left:110px;right:60px;top:480px;font-size:132px;color:#fff;transform-origin:left center">ClipKaro<br>Starter Kit</div>
+  <div class="abs row c" style="top:820px"><span class="ic" data-icon="check,54,#1F1A17"></span><b>Step-by-step guide</b></div>
+  <div class="abs row c" style="top:970px"><span class="ic" data-icon="check,54,#1F1A17"></span><b>Editing presets</b></div>
+  <div class="abs row c" style="top:1120px"><span class="ic" data-icon="check,54,#1F1A17"></span><b>Caption templates</b></div>
+  <div class="abs row c" style="top:1270px"><span class="ic" data-icon="check,54,#1F1A17"></span><b>50+ hook lines</b></div>
+
+  <!-- Scene D: offer -->
+  <div id="dOld" class="abs center h7" style="top:520px;font-size:110px;color:var(--muted)"><span class="strike">₹999<i id="dStrike"></i></span></div>
+  <div id="dNew" class="abs center h" style="top:640px;font-size:340px;color:var(--cta)">₹199</div>
+  <div id="dSub" class="abs center" style="top:1050px;font-size:56px;font-weight:600">One-time · UPI · Instant access</div>
+  <div id="dBtn" class="abs btn" style="left:130px;right:130px;top:1220px;height:160px;border-radius:80px;font-size:64px">Shop Now – ₹199 <span data-icon="arrow,60,#fff"></span></div>
+  <div id="dSmall" class="abs center" style="top:1420px;font-size:44px;color:var(--muted)">Link in bio · lifetime access</div>
+</div>
+
+<script src="common.js"></script>
+<script>
+{
+  window.DURATION = 15;
+  const els = {
+    m1: $('#m1'), m2: $('#m2'), m3: $('#m3'), maroon: $('#maroon'), brand: $('#brand'), brandName: $('#brandName'),
+    aTag: $('#aTag'), aTitle: $('#aTitle'), bTitle: $('#bTitle'), b: $$('.b'),
+    cKick: $('#cKick'), cTitle: $('#cTitle'), c: $$('.c'),
+    dOld: $('#dOld'), dStrike: $('#dStrike'), dNew: $('#dNew'), dSub: $('#dSub'), dBtn: $('#dBtn'), dSmall: $('#dSmall')
+  };
+  window.render = t => {
+    const rot = t * 5;
+    els.m1.style.transform = `rotate(${rot}deg)`;
+    els.m2.style.transform = `rotate(${-rot}deg)`;
+    els.m3.style.transform = `rotate(${rot}deg)`;
+    const dark = easeInOut(prog(t, 5.8, 6.3)) * (1 - easeInOut(prog(t, 10.1, 10.6)));
+    els.maroon.style.opacity = dark;
+    els.m3.style.opacity = dark * .12;
+    els.brandName.style.color = dark > .5 ? '#fff' : 'var(--ink)';
+
+    // A
+    let a = inOut(t, .35, .85, 2.3, 2.65);
+    put(els.aTag, a.o, `translateY(${a.y}px)`);
+    const s = backOut(prog(t, .05, .6));
+    a = inOut(t, .05, .5, 2.3, 2.65);
+    put(els.aTitle, a.o, `translateY(${a.y}px) scale(${lerp(.82, 1, s)})`);
+
+    // B
+    a = inOut(t, 2.65, 3.05, 5.6, 5.95);
+    put(els.bTitle, a.o, `translateY(${a.y}px)`);
+    els.b.forEach((el, i) => {
+      const k = easeOut(prog(t, 3.1 + i * .55, 3.5 + i * .55)), o = easeInOut(prog(t, 5.6, 5.95));
+      put(el, k * (1 - o), `translateX(${(1 - k) * 160}px) translateY(${-o * 50}px)`);
+    });
+
+    // C
+    a = inOut(t, 6.2, 6.6, 10.0, 10.35);
+    put(els.cKick, a.o, `translateY(${a.y}px)`);
+    a = inOut(t, 6.35, 6.85, 10.0, 10.35);
+    put(els.cTitle, a.o, `translateY(${a.y}px) scale(${lerp(.85, 1, backOut(prog(t, 6.35, 6.95)))})`);
+    els.c.forEach((el, i) => {
+      const k = easeOut(prog(t, 7.0 + i * .55, 7.4 + i * .55)), o = easeInOut(prog(t, 10.0, 10.35));
+      put(el, k * (1 - o), `translateX(${(1 - k) * -120}px)`);
+    });
+
+    // D
+    a = inOut(t, 10.6, 11.0);
+    put(els.dOld, a.o, `translateY(${a.y}px)`);
+    els.dStrike.style.transform = `scaleX(${easeOut(prog(t, 11.1, 11.5))})`;
+    const n = prog(t, 11.6, 12.15);
+    put(els.dNew, easeOut(prog(t, 11.6, 11.85)), `scale(${lerp(.55, 1, backOut(n))})`);
+    a = inOut(t, 12.0, 12.4);
+    put(els.dSub, a.o, `translateY(${a.y}px)`);
+    a = inOut(t, 12.3, 12.7);
+    const pulse = t > 12.9 ? 1 + .035 * Math.sin((t - 12.9) * Math.PI * 1.6) : 1;
+    put(els.dBtn, a.o, `translateY(${a.y}px) scale(${pulse})`);
+    a = inOut(t, 12.6, 13.0);
+    put(els.dSmall, a.o, `translateY(${a.y}px)`);
+  };
+}
+</script>
+</body>
+</html>

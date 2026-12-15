@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Video ad 2 – Long video to short clip (9:16, 12s)</title>
+<link rel="stylesheet" href="common.css">
+<style>
+  .stage{width:1080px;height:1920px}
+  .head{left:90px;right:70px;top:330px;font-size:104px}
+  #tl{left:60px;top:900px;width:960px;height:190px;border-radius:24px;overflow:hidden;display:flex;gap:6px;background:#1F1A17;padding:6px}
+  #tl div{flex:1;border-radius:12px}
+  #ticks{left:60px;top:1110px;width:960px;display:flex;justify-content:space-between;font-size:38px;color:var(--muted);font-weight:600}
+  #ph{width:8px;top:870px;height:250px;background:var(--saffron);border-radius:4px;box-shadow:0 0 20px rgba(245,158,11,.8)}
+  #hl{left:614px;top:892px;width:90px;height:206px;border:8px solid var(--saffron);border-radius:20px;box-shadow:0 0 0 9999px rgba(31,26,23,0),0 0 40px rgba(245,158,11,.9)}
+  .cut{width:10px;height:260px;top:866px;background:#fff;border-radius:5px;box-shadow:0 0 30px #fff}
+  #frame{background:var(--ink);border-radius:84px}
+  #clip{overflow:hidden;background:linear-gradient(180deg,#7F1D1D 0%,#EA580C 55%,#F59E0B 100%)}
+  #cap{left:0;right:0;top:38%;line-height:1.25;text-align:center;padding:0 30px}
+  #cap span{display:inline-block;font-family:Poppins;font-weight:800;font-size:62px;color:#fff;padding:2px 12px;border-radius:14px;margin:4px 2px;text-shadow:0 4px 18px rgba(0,0,0,.35)}
+  .chip{background:#fff;border-radius:26px;padding:18px 30px;font-family:Poppins;font-weight:700;font-size:44px;box-shadow:0 16px 40px rgba(0,0,0,.18)}
+  #end{left:0;right:0;top:0;height:1920px;background:var(--cream)}
+  .center{left:0;right:0;text-align:center}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div id="m1" class="abs" data-mandala style="left:440px;top:-300px;width:1100px;height:1100px;color:var(--saffron);opacity:.18"></div>
+  <div class="abs brand" style="left:90px;top:200px;font-size:48px"><span data-logo="72"></span>ClipKaro</div>
+
+  <div id="tA" class="abs h head">1 ghante ki<br>video…</div>
+  <div id="tB" class="abs h head">Best 30 sec<br><span style="color:var(--cta)">dhoondho.</span></div>
+  <div id="tC" class="abs h head" style="top:300px;font-size:92px">Clip + captions<br>+ hook. <span style="color:var(--cta)">Done.</span></div>
+
+  <div id="tlWrap" class="abs" style="inset:0">
+    <div id="tl" class="abs"></div>
+    <div id="ticks" class="abs"><span>00:00</span><span>15:00</span><span>30:00</span><span>45:00</span><span>60:00</span></div>
+    <div id="ph" class="abs"></div>
+  </div>
+  <div id="hl" class="abs"></div>
+  <div id="cut1" class="abs cut" style="left:612px"></div>
+  <div id="cut2" class="abs cut" style="left:698px"></div>
+  <div id="sc" class="abs" data-icon="scissors,130,#7F1D1D"></div>
+
+  <div id="frame" class="abs"></div>
+  <div id="clip" class="abs">
+    <div id="notch" class="abs" style="left:50%;top:22px;width:110px;height:14px;margin-left:-55px;border-radius:7px;background:rgba(0,0,0,.35)"></div>
+    <div id="cap" class="abs"><span>Ye</span><span>galti</span><span>mat</span><span>karna…</span></div>
+    <div id="prog" class="abs" style="left:40px;right:40px;bottom:46px;height:12px;border-radius:6px;background:rgba(255,255,255,.3)"><div id="progFill" style="height:100%;width:0;border-radius:6px;background:#fff"></div></div>
+  </div>
+  <div id="chip1" class="abs chip" style="left:60px;top:1150px;color:var(--maroon)">Hook #27</div>
+  <div id="chip2" class="abs chip" style="right:50px;top:760px;color:var(--cta)">Auto captions</div>
+  <div id="chip3" class="abs chip" style="right:70px;top:1380px">Preset: Warm</div>
+
+  <!-- End card -->
+  <div id="end" class="abs">
+    <div class="abs border-motif" style="left:0;right:0;top:0"></div>
+    <div id="m2" class="abs" data-mandala style="left:-300px;top:1100px;width:1000px;height:1000px;color:var(--saffron);opacity:.16"></div>
+    <div id="e1" class="abs center h7" style="top:330px;font-size:52px;color:var(--maroon)">Ye sab seekho</div>
+    <div id="e2" class="abs center h" style="top:410px;font-size:118px">ClipKaro<br>Starter Kit</div>
+    <div id="e3" class="abs center" style="top:700px;font-size:48px;font-weight:600;color:var(--muted)">Guide · Presets · Captions · 50+ hooks</div>
+    <div id="e4" class="abs center" style="top:820px"><span class="h7 strike" style="font-size:96px;color:var(--muted)">₹999<i id="eStrike"></i></span></div>
+    <div id="e5" class="abs center h" style="top:920px;font-size:300px;color:var(--cta)">₹199</div>
+    <div id="e6" class="abs center" style="top:1270px;font-size:52px;font-weight:600">One-time · UPI · Instant access</div>
+    <div id="e7" class="abs btn" style="left:130px;right:130px;top:1400px;height:156px;border-radius:78px;font-size:62px">Shop Now – ₹199 <span data-icon="arrow,58,#fff"></span></div>
+  </div>
+</div>
+
+<script src="common.js"></script>
+<script>
+{
+  window.DURATION = 12;
+  const colors = ['#7F1D1D','#9A3412','#C2410C','#EA580C','#B45309','#7C2D12','#F59E0B','#C2410C','#9A3412','#7F1D1D','#EA580C','#B45309'];
+  $('#tl').innerHTML = colors.map(c => `<div style="background:linear-gradient(180deg,${c},#1F1A17)"></div>`).join('');
+
+  const E = id => document.getElementById(id);
+  const startRect = { x: 614, y: 892, w: 90, h: 206, r: 20 };
+  const endRect = { x: 290, y: 560, w: 500, h: 900, r: 64 };
+  const words = $$('#cap span');
+
+  window.render = t => {
+    E('m1').style.transform = `rotate(${t * 5}deg)`;
+    E('m2').style.transform = `rotate(${-t * 5}deg)`;
+
+    let a = inOut(t, .1, .5, 2.7, 3.0); put(E('tA'), a.o, `translateY(${a.y}px)`);
+    a = inOut(t, 3.0, 3.4, 5.4, 5.8); put(E('tB'), a.o, `translateY(${a.y}px)`);
+    a = inOut(t, 6.2, 6.6); put(E('tC'), a.o, `translateY(${a.y}px)`);
+
+    // Timeline + playhead
+    const tlIn = easeOut(prog(t, .2, .7)), tlOut = easeInOut(prog(t, 5.2, 5.7));
+    put(E('tlWrap'), tlIn * (1 - tlOut), `translateY(${(1 - tlIn) * 60}px)`);
+    const phx = 60 + 960 * lerp(0, .62, easeInOut(prog(t, .6, 2.9)));
+    E('ph').style.left = (phx - 4) + 'px';
+    E('tl').style.opacity = 1 - .7 * easeOut(prog(t, 3.2, 3.6));
+
+    // Highlight + scissors
+    const hlIn = backOut(prog(t, 3.1, 3.5));
+    E('hl').style.opacity = clamp(prog(t, 3.1, 3.3)) * (1 - prog(t, 5.2, 5.4));
+    E('hl').style.transform = `scale(${lerp(.6, 1, hlIn)})`;
+    const scIn = prog(t, 3.6, 3.9), scMove = easeInOut(prog(t, 4.2, 4.6));
+    const scx = lerp(548, 634, scMove), scy = 740;
+    put(E('sc'), scIn * (1 - prog(t, 4.9, 5.1)), `translate(${scx}px,${scy}px) rotate(${-90 + Math.sin(t * 18) * 8 * (t > 3.9 && t < 4.9)}deg)`);
+    E('sc').style.left = '0px'; E('sc').style.top = '0px';
+    const flash = (c) => Math.max(0, 1 - Math.abs(t - c) / .18);
+    E('cut1').style.opacity = flash(4.05); E('cut2').style.opacity = flash(4.65);
+
+    // Clip morphs into a phone screen
+    const m = easeInOut(prog(t, 5.2, 6.2));
+    const r = { x: lerp(startRect.x, endRect.x, m), y: lerp(startRect.y, endRect.y, m), w: lerp(startRect.w, endRect.w, m), h: lerp(startRect.h, endRect.h, m), r: lerp(startRect.r, endRect.r, m) };
+    const clip = E('clip');
+    Object.assign(clip.style, { left: r.x + 'px', top: r.y + 'px', width: r.w + 'px', height: r.h + 'px', borderRadius: r.r + 'px' });
+    const endFade = easeInOut(prog(t, 9.0, 9.4));
+    clip.style.opacity = prog(t, 5.15, 5.3) * (1 - endFade);
+    const fr = easeOut(prog(t, 5.9, 6.3));
+    Object.assign(E('frame').style, { left: (endRect.x - 22) + 'px', top: (endRect.y - 22) + 'px', width: (endRect.w + 44) + 'px', height: (endRect.h + 44) + 'px' });
+    put(E('frame'), fr * (1 - endFade), `scale(${lerp(.9, 1, fr)})`);
+    E('notch').style.opacity = fr;
+
+    // Captions word by word
+    words.forEach((w, i) => {
+      const s = 6.6 + i * .35, k = backOut(prog(t, s, s + .25));
+      put(w, clamp(prog(t, s, s + .12)), `scale(${lerp(.5, 1, k)})`);
+      const active = t >= s && t < s + .35 + (i === words.length - 1 ? 9 : 0);
+      w.style.background = active ? '#F59E0B' : 'transparent';
+      w.style.color = active ? '#1F1A17' : '#fff';
+    });
+    E('progFill').style.width = (clamp(prog(t, 6.3, 9.0)) * 100) + '%';
+
+    [['chip1', 7.9], ['chip2', 8.15], ['chip3', 8.4]].forEach(([id, s], i) => {
+      const k = backOut(prog(t, s, s + .35));
+      put(E(id), clamp(prog(t, s, s + .15)) * (1 - endFade), `scale(${lerp(.6, 1, k)}) rotate(${i % 2 ? 3 : -3}deg)`);
+    });
+
+    // End card
+    const e = easeInOut(prog(t, 9.0, 9.5));
+    put(E('end'), e > 0 ? 1 : 0, `translateY(${(1 - e) * 1920}px)`);
+    [['e1', 9.4], ['e2', 9.5], ['e3', 9.7], ['e4', 9.9]].forEach(([id, s]) => {
+      const q = inOut(t, s, s + .35); put(E(id), q.o, `translateY(${q.y}px)`);
+    });
+    E('eStrike').style.transform = `scaleX(${easeOut(prog(t, 10.1, 10.4))})`;
+    put(E('e5'), easeOut(prog(t, 10.4, 10.6)), `scale(${lerp(.55, 1, backOut(prog(t, 10.4, 10.9)))})`);
+    a = inOut(t, 10.8, 11.1); put(E('e6'), a.o, `translateY(${a.y}px)`);
+    a = inOut(t, 11.0, 11.3);
+    put(E('e7'), a.o, `translateY(${a.y}px) scale(${t > 11.3 ? 1 + .035 * Math.sin((t - 11.3) * Math.PI * 1.6) : 1})`);
+  };
+}
+</script>
+</body>
+</html>
